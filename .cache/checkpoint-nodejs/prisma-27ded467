@@ -1,0 +1,30 @@
+{
+  "last_reminder": 0,
+  "cached_at": 1778312128791,
+  "version": "5.22.0",
+  "cli_path": "/home/u711648685/domains/chocolate-vulture-466133.hostingersite.com/public_html/.builds/source/crm-deploy/node_modules/prisma/build/index.js",
+  "output": {
+    "product": "prisma",
+    "previous_version": "5.22.0",
+    "checkpoint_version": 4,
+    "local_timestamp_without_timezone": "2026-05-09T07:35:28Z",
+    "current_version": "7.8.0",
+    "current_release_date": 1776867418,
+    "client_event_id": "296dfc39-30bb-4919-91b0-7a842159fdd5",
+    "current_download_url": "https://github.com/prisma/prisma",
+    "package": "prisma",
+    "release_tag": "latest",
+    "install_command": "npm install --save-dev prisma",
+    "schema_providers": [
+      "sqlite"
+    ],
+    "schema_preview_features": [],
+    "schema_generators_providers": [
+      "prisma-client-js"
+    ],
+    "current_changelog_url": "https://github.com/prisma/prisma",
+    "outdated": true,
+    "project_website": "https://prisma.io",
+    "alerts": []
+  }
+}

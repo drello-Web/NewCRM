@@ -1,0 +1,53 @@
+{
+  "last_reminder": 1778390499514,
+  "cached_at": 1778390193135,
+  "version": "5.22.0",
+  "cli_path": "/home/u711648685/domains/chocolate-vulture-466133.hostingersite.com/nodejs/node_modules/.bin/prisma",
+  "output": {
+    "product": "prisma",
+    "previous_version": "5.22.0",
+    "checkpoint_version": 4,
+    "local_timestamp_without_timezone": "2026-05-10T05:16:31Z",
+    "current_version": "7.8.0",
+    "current_release_date": 1776867418,
+    "client_event_id": "fe8d8f25-6faa-47fa-aecd-ce35c163bd3d",
+    "current_download_url": "https://github.com/prisma/prisma",
+    "package": "prisma",
+    "release_tag": "latest",
+    "install_command": "npm install --save-dev prisma",
+    "schema_providers": [
+      "mysql"
+    ],
+    "schema_preview_features": [],
+    "schema_generators_providers": [
+      "prisma-client-js"
+    ],
+    "current_changelog_url": "https://github.com/prisma/prisma",
+    "outdated": true,
+    "project_website": "https://prisma.io",
+    "alerts": []
+  },
+  "product": "prisma",
+  "cli_install_type": "local",
+  "local_timestamp": "2026-05-10T08:07:10Z",
+  "project_hash": "50969c5f",
+  "cli_path_hash": "f2325e01",
+  "endpoint": "https://checkpoint.prisma.io",
+  "arch": "x64",
+  "os": "linux",
+  "node_version": "v18.20.8",
+  "command": "migrate deploy",
+  "schema_providers": [
+    "mysql"
+  ],
+  "schema_preview_features": [],
+  "schema_generators_providers": [
+    "prisma-client-js"
+  ],
+  "cache_file": "/home/u711648685/.cache/checkpoint-nodejs/prisma-f2325e01",
+  "cache_duration": 43200000,
+  "remind_duration": 172800000,
+  "timeout": 5000,
+  "unref": true,
+  "child_path": "/home/u711648685/domains/chocolate-vulture-466133.hostingersite.com/nodejs/node_modules/prisma/build/child"
+}

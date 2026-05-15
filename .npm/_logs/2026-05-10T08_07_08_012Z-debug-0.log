@@ -1,0 +1,19 @@
+0 verbose cli /opt/alt/alt-nodejs18/root/usr/bin/node /opt/alt/alt-nodejs18/root/usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/opt/alt/alt-nodejs18/root/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/u711648685/domains/chocolate-vulture-466133.hostingersite.com/nodejs/.npmrc
+5 silly config load:file:/home/u711648685/.npmrc
+6 silly config load:file:/opt/alt/alt-nodejs18/root/usr/etc/npmrc
+7 verbose title npm exec prisma migrate deploy
+8 verbose argv "exec" "--" "prisma" "migrate" "deploy"
+9 verbose logfile logs-max:10 dir:/home/u711648685/.npm/_logs/2026-05-10T08_07_08_012Z-
+10 verbose logfile /home/u711648685/.npm/_logs/2026-05-10T08_07_08_012Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd /home/u711648685/domains/chocolate-vulture-466133.hostingersite.com/nodejs
+14 verbose os Linux 5.14.0-611.49.1.el9_7.x86_64
+15 verbose node v18.20.8
+16 verbose npm  v10.8.2
+17 verbose exit 0
+18 info ok

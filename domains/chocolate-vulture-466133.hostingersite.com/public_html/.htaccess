@@ -1,0 +1,13 @@
+PassengerAppRoot /home/u711648685/domains/mewshop.store/nodejs
+PassengerAppType node
+PassengerNodejs /opt/alt/alt-nodejs18/root/bin/node
+PassengerStartupFile server.js
+PassengerBaseURI /
+PassengerRestartDir /home/u711648685/domains/mewshop.store/nodejs/tmp
+SetEnv NODE_OPTIONS "--require /home/u711648685/domains/mewshop.store/public_html/.builds/config/preload-timestamp.js"
+SetEnv LSNODE_CONSOLE_LOG console.log
+RewriteRule ^\.builds - [F,L]
+Order Deny,Allow
+Deny from all
+Allow from 49.43.43.18
+Allow from 82.25.120.192
